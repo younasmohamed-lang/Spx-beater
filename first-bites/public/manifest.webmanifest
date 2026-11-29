@@ -1,0 +1,10 @@
+{
+  "name": "FIRST BITES – Discover. Nourish. Grow.",
+  "short_name": "First Bites",
+  "lang": "de",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F6F3EB",
+  "theme_color": "#354638",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
