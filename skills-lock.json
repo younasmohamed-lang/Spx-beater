@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "humanizer": {
+      "commit": "4440bf266fc1958ed52729e830c0c9139f6dbfc3",
+      "computedHash": "84d58620a9efa3a0d8aff5b6f85cad725658b687d609d4d08150421a118a1c8e",
+      "skillPath": "SKILL.md",
+      "source": "blader/humanizer",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
